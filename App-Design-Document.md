@@ -118,104 +118,104 @@ _Other Classes:_
 _Week 1_
 
 TUESDAY (LAYOUT)
-create prototype (1 hours)
-choose and download APIs (2.5 hours)
-create rough layout structure, view controllers, folders, etc + finish Welcome screen (2.5 hours)
+* create prototype (1 hours)
+* choose and download APIs (2.5 hours)
+* create rough layout structure, view controllers, folders, etc + finish Welcome screen (2.5 hours)
 
 WEDNESDAY (LOGIN + GROUP)
-Firebase User setup + Log In screen (4 hours)
-user root node with child nodes: username, name, uid, password, email, about me, groups_joined
-create User model (2 hours)
-vars: username, name, uid, password, email, about me, groups joined
+* Firebase User setup + Log In screen (4 hours)
+* user root node with child nodes: username, name, uid, password, email, about me, groups_joined
+* create User model (2 hours)
+* vars: username, name, uid, password, email, about me, groups joined
 
 THURSDAY (GROUP FEATURES)
-design and code Group model (2 hours)
-vars: array of news ids and user ids
-create Home View Controller (which will display groups) (4 hours)
-implement table view delegate and data source
-cells will display group name and user count
+* design and code Group model (2 hours)
+* vars: array of news ids and user ids
+* create Home View Controller (which will display groups) (4 hours)
+* implement table view delegate and data source
+* cells will display group name and user count
 
 FRIDAY (COMMUNICATION)
-make Create Group Screen + Search Members Screen (3 hours)
-asks for group name and members list (redirects to Search Members screen)
-searches through Firebase to find users based on username, adds to member list
-make Members Screen + Search All Members Screen (3 hours)
-searches through Firebase to find members to add to your group
+* make Create Group Screen + Search Members Screen (3 hours)
+* asks for group name and members list (redirects to Search Members screen)
+* searches through Firebase to find users based on username, adds to member list
+* make Members Screen + Search All Members Screen (3 hours)
+* searches through Firebase to find members to add to your group
 
 _Week 2_
 
 MONDAY
-finish the Members Screen + add search/add function to Search All Members Screen (3 hours)
-work on News model (3 hours)
-vars: news title, timestamp, source, id, summary, and tags
+* finish the Members Screen + add search/add function to Search All Members Screen (3 hours)
+* work on News model (3 hours)
+* vars: news title, timestamp, source, id, summary, and tags
 
 TUESDAY
-finish News model (3 hours)
-work on Profile page (3 hours)
+* finish News model (3 hours)
+* work on Profile page (3 hours)
 
 WEDNESDAY
-finish Profile page (3 hours)
-work on All News Screen (3 hours)
-use news APIs to connect to news sites
-implement Table View delegate and data source
-cells will display: title, time, source, and summary
+* finish Profile page (3 hours)
+* work on All News Screen (3 hours)
+* use news APIs to connect to news sites
+* implement Table View delegate and data source
+* cells will display: title, time, source, and summary
 
 THURSDAY
-finish All News Screen (3 hours)
-use news APIs to connect to news sites
-implement Table View delegate and data source
-cells will display: title, time, source, and summary
-work on Send News screen (3 hours)
-allows user to send news into specified groups and add tags
+* finish All News Screen (3 hours)
+* use news APIs to connect to news sites
+* implement Table View delegate and data source
+* cells will display: title, time, source, and summary
+* work on Send News screen (3 hours)
+* allows user to send news into specified groups and add tags
 
 FRIDAY
-finish Send News screen (3 hours)
-allows user to send news into specified groups and add tags
-Work on Sent News Screen (3 hours)
+* finish Send News screen (3 hours)
+* allows user to send news into specified groups and add tags
+* Work on Sent News Screen (3 hours)
 
 _Week 3_
 
 MONDAY
-Finish Sent News Screen (3 hours)
-Search function (3 hours)
-displays all news that match the hashtag user searched for
+* Finish Sent News Screen (3 hours)
+* Search function (3 hours)
+* displays all news that match the hashtag user searched for
 
 TUESDAY
-work on errors and problems discovered
+* work on errors and problems discovered
 
 WEDNESDAY
-create the ability to save articles (2 hours)
-to be implemented in Detailed News Screen
-start Personal Archives Screen and View Controller (4 hours)
-displays all the articles that a user has saved
+* create the ability to save articles (2 hours)
+* to be implemented in Detailed News Screen
+* start Personal Archives Screen and View Controller (4 hours)
+* displays all the articles that a user has saved
 
 THURSDAY
-finish Personal Archives Screen and View Controller (2 hours)
-displays all the articles that a user has saved
-work on anything unfinished (3 hours)
+* finish Personal Archives Screen and View Controller (2 hours)
+* displays all the articles that a user has saved
+* work on anything unfinished (3 hours)
 
 FRIDAY
-work on anything unfinished (5 hours)
-figure out username in group thing (when you change a username, it should change in the group too)
+* work on anything unfinished (5 hours)
+* figure out username in group thing (when you change a username, it should change in the group too)
 
 _Week 4_
 
 MONDAY
-add highlight functionality to articles (3 hours)
-find out and implement how to remove data from Firebase after 20-30 days (3 hours)
+* add highlight functionality to articles (3 hours)
+* find out and implement how to remove data from Firebase after 20-30 days (3 hours)
 
 TUESDAY
-add like functionality to articles (3 hours)
-work on anything unfinished (3 hours)
+* add like functionality to articles (3 hours)
+* work on anything unfinished (3 hours)
 
 WEDNESDAY
-make everything look prettier (design-wise) (6 hours)
+* make everything look prettier (design-wise) (6 hours)
 
 THURSDAY (APP DEVELOPER + GUIDELINES)
-review App Store guidelines (2 hours)
-check if app follows guidelines (2 hours)
-create Apple developer account (2 hours)
+* review App Store guidelines (2 hours)
+* check if app follows guidelines (2 hours)
+* create Apple developer account (2 hours)
 
 FRIDAY (APP DESCRIPTION)
-finish app icon (3 hours)
-finish app description and key words (3 hours)
+* finish app icon (3 hours)
+* finish app description and key words (3 hours)
