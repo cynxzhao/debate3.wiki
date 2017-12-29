@@ -4,6 +4,7 @@ This app allows users to:
 * send news articles to each other in a fast and efficient manner
 * organize articles by tags
 * save articles of interest
+
 **Audience**
 This app mainly targets people who are interested in current events or who may use news articles in activities such as extemporaneous speaking or debate. It is suitable for most age groups ranging from 15-30.
 
