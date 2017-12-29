@@ -1,4 +1,5 @@
 **Objective**
+
 This app allows users to:
 * create groups
 * send news articles to each other in a fast and efficient manner
@@ -6,9 +7,11 @@ This app allows users to:
 * save articles of interest
 
 **Audience**
+
 This app mainly targets people who are interested in current events or who may use news articles in activities such as extemporaneous speaking or debate. It is suitable for most age groups ranging from 15-30.
 
 **Experience**
+
 As a normal user, I want to be able to:
 
 * read articles
@@ -17,7 +20,9 @@ As a normal user, I want to be able to:
 * save articles of personal interest
 
 **Technical**
+
 _Screens_
+
 * Log In Screen
 * Home Screen (displaying groups)
 * Create Group Screen
@@ -36,7 +41,9 @@ _Screens_
 * Connection to news sites (Guardian, BBC, etc.) through News API
 
 **Views, View Controllers, and other Classes**
+
 _Views:_
+
 * Group Cell
    * display user's groups
    * display title and user count
@@ -48,6 +55,7 @@ _Views:_
    * display title, time, source, and summary
 
 _View Controllers:_
+
 * LogInViewController
    * asks user for username, email, password, name, about me
 * HomeViewController
@@ -81,6 +89,7 @@ _View Controllers:_
    * allows user to edit username, password, email, name, and about me
 
 _Other Classes:_
+
 * UserService
    * add new users into Firebase
    * edit user information in Firebase (such as name)
@@ -94,6 +103,7 @@ _Other Classes:_
    * retrieve groups from Firebase
 
 **Data models**
+
 * User
    * stores user's groups, uid, username, name, password, and about me
 * News
@@ -102,6 +112,7 @@ _Other Classes:_
    * stores an array of article ids and user ids
 
 **MVP Milestones**
+
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 _Week 1_
